@@ -1,8 +1,7 @@
-
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "http://localhost:8080/api/expenses"
+    baseURL: "https://expense-tracker-backend-five-xi.vercel.app/api/expenses"
 });
 
 export default api;
