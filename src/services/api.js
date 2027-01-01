@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "https://expense-tracker-backend-pied-ten.vercel.app/"
+    baseURL: "https://expensetrackerbackend-expense-backe.vercel.app/expenses"
 });
 
 export default api;
